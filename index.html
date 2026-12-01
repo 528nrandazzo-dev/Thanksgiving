@@ -1,220 +1,145 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Harvest Table | Community Thanksgiving Dinner</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harvest Table | Thanksgiving Dinner</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="topbar">
-  <a class="brand" href="#top">Harvest Table</a>
-  <nav aria-label="Main">
+<header>
+  <a class="brand" href="#home">✦ Harvest Table</a>
+  <nav>
+    <a href="#about">Our Event</a>
     <a href="#tickets">Tickets</a>
-    <a href="#donate">Donate</a>
-    <a href="#schedule">Schedule</a>
     <a href="#menu">Menu</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#donate">Donate</a>
   </nav>
+  <a href="#tickets" class="nav-btn">Reserve Seats</a>
 </header>
 
-<main id="top">
+<main id="home">
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="hero-frame">
-      <p class="hosted">Hosted by Marlboro Neighbors Helping Neighbors</p>
-      <h1>Community Thanksgiving Dinner</h1>
-      <p class="lead">An evening of shared food and good company, with every dollar going to the Harvest Hands Food Bank of Monmouth.</p>
-    </div>
-  </section>
+<section class="hero">
+  <div class="hero-content">
+    <p class="eyebrow">MARLBORO NEIGHBORS HELPING NEIGHBORS PRESENTS</p>
+    <span class="ornament">✧ ───── ✧</span>
+    <h1>A Thanksgiving<br><em>Gathering</em></h1>
+    <p class="hero-text">An evening of gratitude, community, and good food. Join us in celebrating the season of giving.</p>
+    <p class="hero-date">SATURDAY, NOVEMBER 28, 2026 &nbsp; | &nbsp; 3–7 PM</p>
+    <a href="#tickets" class="gold-btn">Reserve Your Seats</a>
+  </div>
+</section>
 
-  <!-- Key details -->
-  <section class="details" aria-label="Event details">
-    <div>
-      <h2>Date</h2>
-      <p>Saturday,<br>November 28, 2026</p>
-    </div>
-    <div>
-      <h2>Time</h2>
-      <p><time>3:00 – 7:00 PM</time></p>
-    </div>
-    <div>
-      <h2>Location</h2>
-      <p>Marlboro Recreation Center<br>1996 Recreation Way, Marlboro, NJ</p>
-      <a class="text-link" target="_blank" rel="noopener"
-         href="https://www.google.com/maps/search/?api=1&query=Marlboro+Recreation+Center+Marlboro+NJ">View on map</a>
-    </div>
-    <div>
-      <h2>Parking</h2>
-      <p>Free parking<br>Accessible entrance</p>
-    </div>
-  </section>
+<section class="intro section" id="about">
+  <p class="eyebrow dark">A SEASON OF GRATITUDE</p>
+  <h2>Gather Around the Table</h2>
+  <span class="ornament">✧ ───── ✧</span>
+  <p>Thanksgiving is a time to come together, share a meal, and give back. Join our community for a special holiday dinner benefiting Harvest Hands Food Bank of Monmouth. Every ticket and donation helps support local families.</p>
+</section>
 
-  <!-- Tickets -->
-  <section id="tickets" class="section">
-    <div class="section-head">
-      <h2>Tickets</h2>
-    </div>
+<section class="details">
+  <article class="info-card">
+    <span>✧</span><h3>Date</h3>
+    <p>Saturday, November 28</p><small>2026</small>
+  </article>
+  <article class="info-card">
+    <span>◷</span><h3>Time</h3>
+    <p>3:00 – 7:00 PM</p><small>An afternoon of gratitude</small>
+  </article>
+  <article class="info-card">
+    <span>⌖</span><h3>Location</h3>
+    <p>Marlboro Recreation Center</p><small>1996 Recreation Way, Marlboro, NJ</small>
+    <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Recreation+Center+Marlboro+NJ">Get Directions →</a>
+  </article>
+  <article class="info-card">
+    <span>◇</span><h3>Admission</h3>
+    <p>Family Friendly</p><small>Free parking & accessible entrance</small>
+  </article>
+</section>
 
-    <div class="tickets">
-      <article class="ticket">
-        <h3>Adult</h3>
-        <p class="price">$15</p>
-        <div class="perf"></div>
-        <p class="admit">Admit one</p>
-      </article>
+<section class="section" id="tickets">
+  <p class="eyebrow dark">JOIN US AT THE TABLE</p>
+  <h2>Reserve Your Place</h2>
+  <span class="ornament">✧ ───── ✧</span>
+  <div class="cards">
+    <article class="price-card">
+      <h3>Adult</h3><p class="price">$15</p>
+      <p>Individual admission</p><a href="mailto:harvesttable@example.org">Reserve →</a>
+    </article>
+    <article class="price-card">
+      <h3>Child</h3><p class="price">$8</p>
+      <p>Ages 4–12</p><a href="mailto:harvesttable@example.org">Reserve →</a>
+    </article>
+    <article class="price-card">
+      <h3>Little Ones</h3><p class="price">Free</p>
+      <p>Children under 4</p><a href="mailto:harvesttable@example.org">Reserve →</a>
+    </article>
+    <article class="price-card featured">
+      <span class="ribbon">SPECIAL OFFER</span>
+      <h3>Family 4-Pack</h3><p class="price">$40</p>
+      <p>Admission for four</p><a href="mailto:harvesttable@example.org">Reserve →</a>
+    </article>
+  </div>
+  <p class="notice"><strong>Community Food Drive:</strong> Bring three canned food items and receive $2 off each ticket.</p>
+  <p class="deadline">Please RSVP by Friday, November 20, 2026.</p>
+</section>
 
-      <article class="ticket">
-        <h3>Child, ages 4–12</h3>
-        <p class="price">$8</p>
-        <div class="perf"></div>
-        <p class="admit">Admit one</p>
-      </article>
+<section class="donate" id="donate">
+  <p class="eyebrow">THE GIFT OF GIVING</p>
+  <h2>Make a Difference</h2>
+  <p>100% of ticket proceeds and donations benefit Harvest Hands Food Bank of Monmouth.</p>
+  <div class="cards">
+    <article class="gift-card"><h3>$10</h3><p>Provides 20 meals</p></article>
+    <article class="gift-card"><h3>$25</h3><p>Provides 50 meals</p></article>
+    <article class="gift-card"><h3>$50</h3><p>Provides 100 meals</p></article>
+  </div>
+  <a href="mailto:harvesttable@example.org" class="gold-btn">Make a Donation</a>
+</section>
 
-      <article class="ticket">
-        <h3>Child, under 4</h3>
-        <p class="price">Free</p>
-        <div class="perf"></div>
-        <p class="admit">Admit one</p>
-      </article>
+<section class="section" id="schedule">
+  <p class="eyebrow dark">CELEBRATE TOGETHER</p>
+  <h2>The Evening's Schedule</h2>
+  <span class="ornament">✧ ───── ✧</span>
+  <div class="timeline">
+    <article><time>3:00 PM</time><div><h3>Welcome & Gathering</h3><p>Doors open, Thanksgiving crafts, pumpkin decorating and Thankful Wall.</p></div></article>
+    <article><time>4:00 PM</time><div><h3>Thanksgiving Dinner</h3><p>Gather around the table and enjoy a traditional holiday meal.</p></div></article>
+    <article><time>6:00 PM</time><div><h3>Dessert & Celebration</h3><p>Pie eating contest and seasonal desserts.</p></div></article>
+    <article><time>6:45 PM</time><div><h3>Giving Thanks</h3><p>Food bank recognition, thank-you remarks and raffle.</p></div></article>
+  </div>
+</section>
 
-      <article class="ticket ticket-feature">
-        <h3>Family 4-Pack</h3>
-        <p class="price">$40</p>
-        <p class="tag">On sale</p>
-        <div class="perf"></div>
-        <p class="admit">Admits four</p>
-      </article>
-    </div>
+<section class="section menu-section" id="menu">
+  <p class="eyebrow dark">A TRADITIONAL HOLIDAY FEAST</p>
+  <h2>From Our Table</h2>
+  <span class="ornament">✧ ───── ✧</span>
+  <div class="cards menu-cards">
+    <article class="menu-card"><h3>✧ Main Courses</h3><p>Roasted Turkey</p><p>Honey-Glazed Ham</p><p>Stuffed Acorn Squash</p></article>
+    <article class="menu-card"><h3>✧ Traditional Sides</h3><p>Mashed Potatoes</p><p>Homemade Stuffing</p><p>Mac & Cheese</p><p>Green Beans & Cornbread</p><p>Cranberry Sauce</p></article>
+    <article class="menu-card"><h3>✧ Desserts</h3><p>Classic Pumpkin Pie</p><p>Seasonal Sweets</p></article>
+    <article class="menu-card"><h3>✧ Beverages</h3><p>Warm Apple Cider</p><p>Fresh Coffee</p><p>Water</p></article>
+  </div>
+  <p class="allergy">Please inform an event staff member of any allergy concerns upon arrival.</p>
+</section>
 
-    <p class="drive-note"><strong>Food drive:</strong> bring 3 canned foods and take $2 off each ticket.</p>
-
-    <div class="rsvp">
-      <h3>RSVP: Reserve Your Seat</h3>
-      <p>Please RSVP by <strong>Friday, November 20, 2026</strong>.</p>
-    </div>
-
-    <!-- Goes nowhere for now. Add your ticket link later. -->
-    <div class="cta"><button type="button" class="btn">Buy Tickets</button></div>
-  </section>
-
-  <!-- Donate -->
-  <section id="donate" class="donate">
-    <div class="section-head">
-      <h2>Help Fill a Table</h2>
-      <p>100% of tickets and donations go to the Harvest Hands Food Bank of Monmouth.</p>
-    </div>
-
-    <div class="gifts">
-      <article class="gift">
-        <p class="amount">$10</p>
-        <p class="meals">20 meals</p>
-      </article>
-      <article class="gift">
-        <p class="amount">$25</p>
-        <p class="meals">50 meals</p>
-      </article>
-      <article class="gift">
-        <p class="amount">$50</p>
-        <p class="meals">100 meals</p>
-      </article>
-    </div>
-
-    <!-- Goes nowhere for now. Add your donation link later. -->
-    <div class="cta"><button type="button" class="btn btn-gold">Donate Meals</button></div>
-  </section>
-
-  <!-- Schedule -->
-  <section id="schedule" class="section">
-    <div class="section-head">
-      <h2>The Evening</h2>
-    </div>
-
-    <ol class="timeline">
-      <li>
-        <time>3:00 PM</time>
-        <p>Doors open. Kids craft corner, pumpkin decorating and the Thankful Wall.</p>
-      </li>
-      <li>
-        <time>4:00 PM</time>
-        <p>Dinner is served.</p>
-      </li>
-      <li>
-        <time>6:00 PM</time>
-        <p>Pie eating contest and dessert.</p>
-      </li>
-      <li>
-        <time>6:45 PM</time>
-        <p>Food bank thank-you and raffle.</p>
-      </li>
-    </ol>
-  </section>
-
-  <!-- Menu -->
-  <section id="menu" class="section">
-    <div class="section-head">
-      <h2>Menu</h2>
-    </div>
-
-    <div class="menu">
-      <article>
-        <h3>Mains</h3>
-        <ul>
-          <li>Roasted turkey</li>
-          <li>Honey-glazed ham</li>
-          <li>Stuffed acorn squash <em>(vegetarian)</em></li>
-        </ul>
-      </article>
-      <article>
-        <h3>Sides</h3>
-        <ul>
-          <li>Mashed potatoes</li>
-          <li>Stuffing</li>
-          <li>Mac &amp; cheese</li>
-          <li>Green beans</li>
-          <li>Cranberry sauce</li>
-          <li>Cornbread</li>
-        </ul>
-      </article>
-      <article>
-        <h3>Dessert</h3>
-        <ul>
-          <li>Pumpkin pie</li>
-        </ul>
-      </article>
-      <article>
-        <h3>Drinks</h3>
-        <ul>
-          <li>Warm apple cider</li>
-          <li>Water</li>
-          <li>Coffee</li>
-        </ul>
-      </article>
-    </div>
-
-    <p class="allergy"><strong>Allergy concerns?</strong> Please tell a staff member when you arrive.</p>
-  </section>
-
-  <!-- Volunteer -->
-  <section class="volunteer">
-    <h2>Volunteer</h2>
-    <p>Want to lend a hand? Email <a href="mailto:harvesttable@example.org">harvesttable@example.org</a>.</p>
-  </section>
+<section class="volunteer">
+  <p class="eyebrow">BE PART OF SOMETHING MEANINGFUL</p>
+  <h2>Give the Gift of Your Time</h2>
+  <p>Help us make this Thanksgiving memorable. We welcome community volunteers.</p>
+  <a href="mailto:harvesttable@example.org" class="gold-btn">Become a Volunteer</a>
+</section>
 
 </main>
 
 <footer>
-  <p class="brand">Harvest Table</p>
-  <p>Thank you for showing up. Happy Thanksgiving!</p>
-  <!-- Replace # with the Harvest Hands website address -->
-  <a class="footer-link" href="#">
-    <img src="HarvestHands_logo-400.png" alt="Harvest Hands Food Bank logo">
-    <span>Go to Harvest Hands</span>
-  </a>
+  <a class="brand" href="#home">✦ Harvest Table</a>
+  <p>Hosted by Marlboro Neighbors Helping Neighbors</p>
+  <p>Supporting Harvest Hands Food Bank of Monmouth</p>
+  <p class="footer-bottom">With gratitude, from our table to yours. | Thanksgiving 2026</p>
 </footer>
 
 </body>
