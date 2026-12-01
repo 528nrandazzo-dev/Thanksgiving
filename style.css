@@ -2,14 +2,14 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap');
 
 :root {
-  --cream: #f8f5ee;
-  --paper: #fffdf8;
-  --green: #344b38;
-  --orange: #b96e3d;
-  --gold: #c59b55;
-  --dark: #292b24;
-  --muted: #77776e;
-  --border: #e7e0d4;
+  --cream: #f8f1e7;
+  --paper: #fffaf2;
+  --green: #713b32;
+  --orange: #b65f35;
+  --gold: #d5a34f;
+  --dark: #352820;
+  --muted: #78685d;
+  --border: #e6d7c5;
 }
 
 * {
@@ -72,23 +72,20 @@ nav a:hover {
   color: var(--orange);
 }
 
-.btn,
-button {
+.btn {
   display: inline-block;
   padding: 12px 23px;
   background: var(--green);
   color: white;
   border: 1px solid var(--green);
   border-radius: 5px;
-  font: 700 13px 'DM Sans', sans-serif;
-  cursor: pointer;
+  font-weight: 700;
   transition: 0.2s;
 }
 
-.btn:hover,
-button:hover {
-  background: #25382a;
-  transform: translateY(-2px);
+.btn:hover {
+  background: var(--orange);
+  border-color: var(--orange);
 }
 
 .hero {
@@ -99,7 +96,7 @@ button:hover {
   justify-content: center;
   text-align: center;
   color: white;
-  background: linear-gradient(rgba(27,39,29,.78), rgba(27,39,29,.78)), url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1800&q=85") center/cover;
+  background: linear-gradient(rgba(53,40,32,.72), rgba(53,40,32,.72)), url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1800&q=85") center/cover;
 }
 
 .hero-content {
@@ -122,7 +119,7 @@ button:hover {
 
 .hero p {
   max-width: 650px;
-  margin: 0 auto 25px;
+  margin: 0 auto 20px;
   font-size: 16px;
 }
 
@@ -170,7 +167,7 @@ section {
   background: var(--paper);
   border: 1px solid var(--border);
   border-radius: 9px;
-  box-shadow: 0 8px 25px rgba(0,0,0,.06);
+  box-shadow: 0 8px 25px rgba(53,40,32,.07);
   transition: .2s;
 }
 
@@ -211,39 +208,30 @@ section {
   margin: 12px 0;
 }
 
-.price-card.featured {
-  border: 2px solid var(--gold);
-  background: #fffaf0;
-}
-
-.price-card .btn {
-  margin-top: 18px;
-}
-
 .details {
   background: var(--green);
   color: white;
 }
 
-.details h2 {
+.details .section-head h2 {
   color: white;
 }
 
 .details .section-head p {
-  color: #e0e5dc;
+  color: #f1dfd1;
 }
 
-.info-card {
-  background: rgba(255,255,255,.08);
-  text-align: center;
+.details .info-card {
+  background: rgba(255,255,255,.09);
   border-color: rgba(255,255,255,.2);
+  text-align: center;
 }
 
-.info-card h3 {
-  color: #e8c58a;
+.details .info-card h3 {
+  color: var(--gold);
 }
 
-.info-card p {
+.details .info-card p {
   color: white;
 }
 
@@ -298,7 +286,7 @@ section {
 }
 
 .donate {
-  background: #eee9dc;
+  background: #eee2d2;
 }
 
 .gift-card {
@@ -334,7 +322,7 @@ section {
 
 footer {
   padding: 45px 20px 20px;
-  background: #252c25;
+  background: #352820;
   color: white;
   text-align: center;
 }
@@ -349,21 +337,20 @@ footer h2 {
 }
 
 footer p {
-  color: #c4c9bf;
+  color: #e6d7c5;
   font-size: 13px;
   margin: 12px 0;
 }
 
 footer a {
-  color: #e8c58a;
+  color: var(--gold);
 }
 
 .footer-bottom {
   margin-top: 25px;
   padding-top: 18px;
-  border-top: 1px solid #465047;
+  border-top: 1px solid #6a5143;
   font-size: 12px;
-  color: #aeb5aa;
 }
 
 @media (max-width: 800px) {
@@ -404,3 +391,4 @@ footer a {
     grid-template-columns: 1fr;
     gap: 5px;
   }
+}
